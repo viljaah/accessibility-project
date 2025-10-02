@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../style.css" />
+    <title>Submit Your Recipe</title>
+  </head>
+  <body>
+    <p><a class="top_text" href="#skip">Skip to main content</a></p>
+    <img
+      tabindex="0"
+      class="banner"
+      src="../img/banner.jpg"
+      alt="Fresh vegetables and herbs on a wooden cutting board with cooking utensils"
+    />
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html" aria-label="Home page">Home</a></li>
+        <li><a href="sub-page.html" aria-label="Submit recipe page">Submit Recipe</a></li>
+        <li><a href="" aria-label="Knowledge resources">Cooking Tips</a></li>
+        <li><a href="" aria-label="Activities page">Events</a></li>
+        <li><a href="" aria-label="Contact page">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <main id="skip">
+      <h1 tabindex="0">Popular Recipe Categories</h1>
+      <p tabindex="0" class="intro-text">
+        Explore what our community loves to cook! Here's a breakdown of our most 
+        popular recipe categories and their average preparation times.
+      </p>
+
+      <table tabindex="0">
+        <caption>Recipe Statistics by Category</caption>
+        <thead>
+          <tr>
+            <th tabindex="0">Category</th>
+            <th tabindex="0">Recipes Shared</th>
+            <th tabindex="0">Avg. Prep Time</th>
+            <th tabindex="0">Difficulty</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td tabindex="0">Italian</td>
+            <td tabindex="0">127</td>
+            <td tabindex="0">45 min</td>
+            <td tabindex="0">Medium</td>
+          </tr>
+          <tr>
+            <td tabindex="0">Asian Fusion</td>
+            <td tabindex="0">98</td>
+            <td tabindex="0">30 min</td>
+            <td tabindex="0">Easy</td>
+          </tr>
+          <tr>
+            <td tabindex="0">Baking</td>
+            <td tabindex="0">156</td>
+            <td tabindex="0">90 min</td>
+            <td tabindex="0">Hard</td>
+          </tr>
+          <tr>
+            <td tabindex="0">Quick Meals</td>
+            <td tabindex="0">203</td>
+            <td tabindex="0">20 min</td>
+            <td tabindex="0">Easy</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h1 tabindex="0">Share Your Favorite Recipe</h1>
+      <p tabindex="0" class="intro-text">
+        We'd love to add your recipe to our collection! Please fill out the form 
+        below to share your culinary creation with our community. All fields marked 
+        with an asterisk (*) are required.
+      </p>
+
+      <form action="nowhere" method="POST" aria-label="Recipe submission form">
+        <div class="contribute">
+          <div class="contribute_field">
+            <label for="firstName">First name <span>*</span></label>
+            <input 
+              type="text" 
+              id="firstName" 
+              name="firstName" 
+              required 
+              aria-required="true"
+              aria-label="Your first name" 
+            />
+          </div>
+      
+          <div class="contribute_field">
+            <label for="lastName">Last name <span>*</span></label>
+            <input 
+              type="text" 
+              id="lastName" 
+              name="lastName" 
+              required 
+              aria-required="true"
+              aria-label="Your last name" 
+            />
+          </div>
+      
+          <div class="contribute_field">
+            <label for="email">Email <span>*</span></label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              required 
+              aria-required="true"
+              aria-label="Your email address" 
+            />
+          </div>
+
+          <div class="contribute_field">
+            <label for="recipeName">Recipe Name <span>*</span></label>
+            <input 
+              type="text" 
+              id="recipeName" 
+              name="recipeName" 
+              required 
+              aria-required="true"
+              aria-label="Name of your recipe" 
+            />
+          </div>
+
+          <div class="contribute_field">
+            <label for="difficulty">Difficulty Level</label>
+            <select 
+              id="difficulty" 
+              name="difficulty" 
+              aria-label="Select difficulty level"
+            >
+              <option value="">-- Select difficulty --</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="contribute_field">
+            <label for="prepTime">Preparation Time (minutes)</label>
+            <input 
+              type="number" 
+              id="prepTime" 
+              name="prepTime" 
+              min="1"
+              aria-label="Preparation time in minutes" 
+            />
+          </div>
+      
+          <div class="contribute_field">
+            <label for="recipe">Your Recipe <span>*</span></label>
+            <textarea
+              id="recipe"
+              name="recipe"
+              rows="8"
+              cols="20"
+              required 
+              aria-required="true"
+              placeholder="Share your ingredients and cooking instructions..."
+              aria-label="Your complete recipe with ingredients and instructions"
+            ></textarea>
+          </div>
+        </div>
+        <div class="button_container">
+          <button type="submit" aria-label="Submit your recipe">Share Recipe</button>
+        </div>
+      </form>      
+    </main>
+
+    <footer>
+      <p>© 2025 Kitchen Collective. All recipes shared with love.</p>
+    </footer>
+  </body>
+</html>
